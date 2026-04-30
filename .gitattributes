@@ -1,0 +1,31 @@
+# ── Model files (large binary — never diff as text) ───────────────────────────
+*.h5    binary
+*.hdf5  binary
+
+# ── Python source files (force Unix line endings) ─────────────────────────────
+*.py    text eol=lf
+
+# ── Text files ────────────────────────────────────────────────────────────────
+*.txt   text eol=lf
+*.md    text eol=lf
+*.csv   text eol=lf
+
+# ── Requirements ──────────────────────────────────────────────────────────────
+requirements.txt    text eol=lf
+
+# ── Shell scripts (must be LF on all platforms) ───────────────────────────────
+*.sh    text eol=lf
+
+# ── Windows batch files (must be CRLF) ────────────────────────────────────────
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# ── Images (binary, don't diff) ───────────────────────────────────────────────
+*.jpg   binary
+*.jpeg  binary
+*.png   binary
+*.gif   binary
+
+# ── Git-specific files ────────────────────────────────────────────────────────
+.gitignore          text eol=lf
+.gitattributes      text eol=lf
